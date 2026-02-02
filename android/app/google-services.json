@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "235315459821",
+    "project_id": "little-loop-8d1f9",
+    "storage_bucket": "little-loop-8d1f9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:235315459821:android:49912f4c5e94522c89fee4",
+        "android_client_info": {
+          "package_name": "com.example.little_loop"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAx4HtlWdJkGbNqhz4NmXHf1wL9xCdV_M0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
